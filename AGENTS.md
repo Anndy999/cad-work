@@ -12,3 +12,5 @@
 可联网检查上游版本。升级须审查、更新锁文件和 Skill，并重新验证。以上是仓库内 Codex 执行规则。
 
 使用现有专用仓库 checkout。源码放 `src/`，需求与版本记录放 `models/`，输入资料放 `references/`，生成物放 `exports/`，验证放 `tests/`。保护客户资料，提交前确认范围。
+
+`cases/` 是独立案例数据区，处理案例仍须先完成上述 CAD Skill 预检。案例副本在 `working/` 修改，交付写入 `output/`，禁止覆盖 `original/`。详见 [案例工作流程](cases/xianyucad/README.md)。
