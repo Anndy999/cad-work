@@ -2,6 +2,7 @@
 cad_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
 export PATH="$cad_root/.venv/bin:$PATH"
 export UV_CACHE_DIR="$cad_root/.cache/uv"
+export UV_NO_BUILD=1
 export XDG_CACHE_HOME="$cad_root/.cache/xdg"
 export MPLCONFIGDIR="$cad_root/.cache/matplotlib"
 export CAD_STATE_DIR="$cad_root/.cache/cad/state"
